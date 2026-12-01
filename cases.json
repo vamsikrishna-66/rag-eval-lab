@@ -1,0 +1,10 @@
+[
+  {"query":"return unopened items after delivery","relevant":["returns"]},
+  {"query":"when are refunds issued after warehouse inspection","relevant":["refunds"]},
+  {"query":"express shipping business days","relevant":["shipping"]},
+  {"query":"password reset revoke sessions","relevant":["security"]},
+  {"query":"download billing invoices","relevant":["billing"]},
+  {"query":"tracking shipments dispatch email","relevant":["tracking"]},
+  {"query":"returns and refunds for unopened items","relevant":["returns","refunds"]},
+  {"query":"terraform Kubernetes provisioning","relevant":[]}
+]

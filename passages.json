@@ -1,0 +1,8 @@
+[
+  {"id":"returns","text":"Customers can return unopened items within 30 days of delivery. Request a return label from the orders dashboard."},
+  {"id":"refunds","text":"Refunds are issued to the original payment method within five business days after warehouse inspection."},
+  {"id":"shipping","text":"Express shipping takes two business days. Standard shipping takes five to seven business days."},
+  {"id":"security","text":"To revoke sessions after a password reset, open Account Security and select Sign out everywhere."},
+  {"id":"billing","text":"Billing administrators can download monthly invoices as PDFs from the billing portal."},
+  {"id":"tracking","text":"Track shipments using the tracking link in the dispatch email. Carriers may take one day to post tracking events."}
+]
